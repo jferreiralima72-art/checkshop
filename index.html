@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <title>Lista de Compras</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- TELA DE LOGIN -->
+<div class="login-container" id="login">
+
+  <h2>Compras</h2>
+
+  <div class="icone">🛒</div>
+
+  <input type="text" id="usuario" placeholder="Usuário">
+  <input type="password" id="senha" placeholder="Senha">
+
+  <button onclick="login()">Entrar</button>
+
+</div>
+
+<!-- APP -->
+<div id="app" style="display:none;">
+
+  <h1>🛒 Lista de Compras</h1>
+
+  <input type="text" id="produto" placeholder="Digite o produto">
+  <button onclick="adicionarProduto()">Adicionar</button>
+
+  <ul id="lista"></ul>
+
+  <h2>Total: R$ <span id="total">0.00</span></h2>
+
+  <!-- BOTÕES ORGANIZADOS -->
+  <div class="botoes-final">
+    <button onclick="limparLista()">🧹 Limpar Lista</button>
+    <button onclick="logout()">Sair</button>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
